@@ -1,0 +1,14 @@
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\bin\Debug\net9.0\DesafioMenuFunc.exe
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\bin\Debug\net9.0\DesafioMenuFunc.deps.json
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\bin\Debug\net9.0\DesafioMenuFunc.runtimeconfig.json
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\bin\Debug\net9.0\DesafioMenuFunc.dll
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\bin\Debug\net9.0\DesafioMenuFunc.pdb
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.AssemblyInfoInputs.cache
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.AssemblyInfo.cs
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.csproj.CoreCompileInputs.cache
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.dll
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\refint\DesafioMenuFunc.dll
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.pdb
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\DesafioMenuFunc.genruntimeconfig.cache
+C:\Users\49631963870\Desktop\Back-End\DesafioMenuFunc\obj\Debug\net9.0\ref\DesafioMenuFunc.dll
